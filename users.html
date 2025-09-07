@@ -1,0 +1,26 @@
+<div class="users-container">
+  <h2>👥 Users</h2>
+
+  <!-- Search Box -->
+  <input
+    type="text"
+    [(ngModel)]="searchTerm"
+    (input)="filterUsers()"
+    placeholder="Search users..."
+    class="search-box"
+  />
+
+  <div class="users-list">
+    <div class="card" *ngFor="let user of filteredUsers">
+      <h5>{{ user.username }}</h5>
+      <p>{{ user.email }}</p>
+    </div>
+  </div>
+
+  <!-- لو مفيش نتائج -->
+  <p *ngIf="filteredUsers.length === 0" class="no-results">
+    ❌ No users found.
+  </p>
+</div>
+
+

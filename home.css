@@ -1,0 +1,8 @@
+.home-card {
+  max-width: 600px;
+  margin: 0 auto; /* يجي في النص */
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
